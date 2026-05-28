@@ -50,6 +50,6 @@ cat << 'WHALE'
 WHALE
 printf '\033[0m'
 
-printf '\033[1m\033[32m  Hello from an image I built myself!\033[0m\n'
+printf '\033[1m\033[32m  Hola pero en español ahora!\033[0m\n'
 printf '  Container: \033[34m%s\033[0m\n' "$(hostname)"
 printf '  Kernel:    \033[34m%s\033[0m\n' "$(uname -r)"
